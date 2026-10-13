@@ -3,6 +3,7 @@ module github.com/vitor-laguardia/snippetbox
 go 1.26.4
 
 require (
+	github.com/go-playground/form/v4 v4.5.0
 	github.com/jackc/pgx/v5 v5.11.0
 	github.com/justinas/alice v1.2.0
 )
