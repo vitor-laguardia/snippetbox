@@ -93,11 +93,3 @@ func (m *SnippetModel) Latest() ([]Snippet, error) {
 	return snippets, nil
 
 }
-
-func (s Snippet) FormattedCreated() string {
-	return s.Created.UTC().Format("2006-01-02 15:04:05.00")
-}
-
-func (s Snippet) FormattedExpires() string {
-	return s.Expires.UTC().Format("2006-01-02 15:04:05.00")
-}
