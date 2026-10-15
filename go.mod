@@ -3,6 +3,8 @@ module github.com/vitor-laguardia/snippetbox
 go 1.26.4
 
 require (
+	github.com/alexedwards/scs/postgresstore v0.0.0-20251002162104-209de6e426de
+	github.com/alexedwards/scs/v2 v2.9.0
 	github.com/go-playground/form/v4 v4.5.0
 	github.com/jackc/pgx/v5 v5.11.0
 	github.com/justinas/alice v1.2.0
